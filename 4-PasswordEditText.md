@@ -1,5 +1,7 @@
 The purpose of the view, which is provided by the class `PasswordEditText` is to enter passwords. This class is extended from the class `EditText`, which has been discussed in the previous section. The changes of the child class in comparison to its parent class are not only restricted to the changed input type, which causes the entered characters to be replaced by dots, as the functionality to verify and visualize the password strength has also been added. The appearance of such a view can be seen in the example below:
 
+![](https://github.com/michael-rapp/AndroidMaterialValidation/blob/master/doc/images/password_edittext.png)
+
 In order to verify the password strength, multiple constraints can be added to an instance of the class `PasswordEditText`. Such constraints are meant to be implementations of the interface `Constraint` and therefore must implement the method `isSatisfied(Type):boolean`, which allows to determine, whether a specific value satisfies the constraint. When multiple constraints are added to a view, the fraction of satisfied constraints is calculated each time, the value of the `PasswordEditText` changes. The more constraints are satisfied, the stronger the entered password. The following methods can be used to add or remove constraints to or from an instance of the class `PasswordEditText`:
 
 * `addConstraint(Constraint):void`
