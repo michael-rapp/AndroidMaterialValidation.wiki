@@ -1,0 +1,7 @@
+The purpose of the class `Spinner` is to provide a validateable variant of the Android SDK's built-in view `android.widget.Spinner`. The libary's `Spinner` implementation provides most of the methods, which are provided by the corresponding API class. The appearance of such a spinner, when showing a validation error, is shown below:
+
+![](https://github.com/michael-rapp/AndroidMaterialValidation/blob/master/doc/images/spinner.png)
+
+In contrast to the Android SDK's built-in `Spinner`, the first item of the spinner, which is provided by this library, is not selected by default. Instead the view's hint, which can be set by using the `setHint`-method, is shown when no item is selected.
+
+The classes `EditText` and `PasswordEditText`, which have been discussed in the previous sections of this documentation, allow to enter texts, which are represented by instances of the type `CharSequence` and therefore the `Validator` instances, which should be added to such views, must be parametrized with the generic type `CharSequence`. Anyways, the adapter, which contains the items of a `Spinner` view, can contain any type of data and therefore the validators, which should be added to a spinner, must be parametrized with the generic type `java.lang.Object`.
