@@ -2,6 +2,6 @@ All views, which are provided by the library, contain a line at the bottom edge 
 
 All views allow to set a so called "hint", which is a text that is shown as the value of the view, when no value has been set. In addition so called "helper texts" provide a second possibility to show information about the view to the user. Helper texts are texts, which are shown at the bottom of a view when no validation errors are currently shown. The purpose of these texts is to provide additional information about how the validation of the view works, for example what kind of characters are allowed. An example of a view with such a helper text is shown in the image below. The helper text of a view can be set by using the XML attribute `helperText` or by calling the method `setHelperText(CharSequence):void`. The current helper text, which is null by default, is returned by the method `getHelperText():CharSequence`.
 
-![](doc/images/helpertext.png)
+![](https://github.com/michael-rapp/AndroidMaterialValidation/blob/master/doc/images/helpertext.png)
 
 The text color of a view's helper text can also be changed, by using the XML attribute `helperTextColor` or by programmatically calling the method `setHelperTextColor(int):void` of the class `AbstractValidateableView`. The current text color can be retrieved by calling the method `getHelperTextColor():int` instead.
